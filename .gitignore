@@ -1,0 +1,50 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.whl
+pip-wheel-metadata/
+
+# Virtualenvs
+venv/
+env/
+.venv/
+ENV/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+
+# Build
+build/
+dist/
+
+# Test caches
+.pytest_cache/
+
+# Env / secrets
+.env
+config.ini        # if it contains secrets or private info; use config.example instead
+
+# Keys & credentials (DO NOT commit)
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+*.p12
+*.jks
+
+# Other
+*.bak
+*.swp"venv/" 
+"*.pem" 
+"config.ini"  
